@@ -1,0 +1,7 @@
+{
+  "model": "scale",
+  "scale": 1.63135,
+  "depth_imgsz": 384,
+  "n_points": 5,
+  "loo_mae_m": 0.3554
+}
